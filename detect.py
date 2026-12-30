@@ -1,47 +1,156 @@
-"""Run the complete AirWatch processing pipeline in the correct order.
+"""Run the complete AirWatch pipeline from the repository root.
 
 Usage:
     python detect.py
 
-The pipeline intentionally uses quality_checks.py as the single
-quality-screening stage. extreme_value_analysis.py currently duplicates
-that functionality and is not run separately.
+Stages:
+    1. Data quality checks
+    2. Anomaly detection
+    3. Episode grouping
+    4. Alert generation
+
+The script stops immediately if a stage fails or does not create its
+expected output. It uses the same Python interpreter that runs detect.py,
+so the active virtual environment is respected.
 """
+
 from pathlib import Path
 import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent
+
+SOURCE_DATA = ROOT / "data" / "coimbatore_2025.csv"
+
 STAGES = [
-    ("Data quality checks", ROOT / "src" / "quality_checks.py"),
-    ("Anomaly detection", ROOT / "src" / "anomaly_detection.py"),
-    ("Episode grouping", ROOT / "src" / "event_grouping.py"),
-    ("Alert generation", ROOT / "src" / "alert_generation.py"),
+    {
+        "name": "Data quality checks",
+        "script": ROOT / "src" / "quality_checks.py",
+        "outputs": [
+            ROOT / "data" / "processed" / "quality_checked_data.csv",
+            ROOT / "reports" / "data_quality_summary.txt",
+        ],
+    },
+    {
+        "name": "Anomaly detection",
+        "script": ROOT / "src" / "anomaly_detection.py",
+        "outputs": [
+            ROOT / "data" / "processed" / "anomaly_detection_results.csv",
+            ROOT / "models" / "isolation_forest_model.joblib",
+            ROOT / "reports" / "anomaly_detection_summary.txt",
+        ],
+    },
+    {
+        "name": "Episode grouping",
+        "script": ROOT / "src" / "event_grouping.py",
+        "outputs": [
+            ROOT / "data" / "processed" / "potential_pollution_episodes.csv",
+            ROOT / "reports" / "potential_pollution_episodes.txt",
+        ],
+    },
+    {
+        "name": "Alert generation",
+        "script": ROOT / "src" / "alert_generation.py",
+        "outputs": [
+            ROOT / "alerts.csv",
+            ROOT / "reports" / "alert_generation_summary.txt",
+        ],
+    },
 ]
 
 
-def main() -> int:
-    for label, script in STAGES:
-        if not script.is_file():
-            print(f"ERROR: Missing pipeline stage: {script}")
-            return 1
+def validate_project() -> bool:
+    """Check required source files before starting the pipeline."""
+    if not SOURCE_DATA.is_file():
+        print(f"ERROR: Source dataset not found: {SOURCE_DATA}")
+        print("Expected: data/coimbatore_2025.csv")
+        return False
 
-    for label, script in STAGES:
-        print(f"\n{'=' * 64}\n{label}\n{'=' * 64}", flush=True)
+    missing_scripts = [
+        stage["script"]
+        for stage in STAGES
+        if not stage["script"].is_file()
+    ]
+
+    if missing_scripts:
+        print("ERROR: The following pipeline scripts are missing:")
+        for path in missing_scripts:
+            print(f"  - {path}")
+        return False
+
+    return True
+
+
+def run_stage(stage: dict) -> bool:
+    """Run one stage and verify that its expected files were created."""
+    name = stage["name"]
+    script = stage["script"]
+
+    print("\n" + "=" * 68, flush=True)
+    print(f"STAGE: {name}", flush=True)
+    print(f"FILE:  {script.relative_to(ROOT)}", flush=True)
+    print("=" * 68, flush=True)
+
+    try:
         result = subprocess.run(
-            [sys.executable, str(script)],
+            [sys.executable, "-u", str(script)],
             cwd=ROOT,
             check=False,
         )
-        if result.returncode != 0:
-            print(
-                f"\nPipeline stopped: {label} failed "
-                f"with exit code {result.returncode}."
-            )
-            return result.returncode
+    except OSError as error:
+        print(f"ERROR: Could not start {name}: {error}")
+        return False
 
-    print("\nAirWatch pipeline completed successfully.")
-    print("Launch the dashboard with: streamlit run app.py")
+    if result.returncode != 0:
+        print(
+            f"\nERROR: {name} failed with exit code "
+            f"{result.returncode}."
+        )
+        print("Fix the error shown above before running the next stage.")
+        return False
+
+    missing_outputs = [
+        path for path in stage["outputs"]
+        if not path.is_file() or path.stat().st_size == 0
+    ]
+
+    if missing_outputs:
+        print(f"ERROR: {name} finished but expected output is missing/empty:")
+        for path in missing_outputs:
+            print(f"  - {path.relative_to(ROOT)}")
+        return False
+
+    print(f"SUCCESS: {name} completed.", flush=True)
+    return True
+
+
+def main() -> int:
+    print("AIRWATCH - AI-BASED POLLUTION PATTERN ANALYSIS")
+    print(f"Project folder: {ROOT}")
+    print(f"Python executable: {sys.executable}")
+
+    if not validate_project():
+        return 1
+
+    # Ensure output directories exist before the first stage runs.
+    for folder in (
+        ROOT / "data" / "processed",
+        ROOT / "models",
+        ROOT / "reports",
+    ):
+        folder.mkdir(parents=True, exist_ok=True)
+
+    for stage in STAGES:
+        if not run_stage(stage):
+            print("\nPIPELINE STOPPED. No later stages were executed.")
+            return 1
+
+    print("\n" + "=" * 68)
+    print("AIRWATCH PIPELINE COMPLETED SUCCESSFULLY")
+    print("=" * 68)
+    print("Generated alert file: alerts.csv")
+    print("To open the dashboard, run:")
+    print("streamlit run app.py")
     return 0
 
 
