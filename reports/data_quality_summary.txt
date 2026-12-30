@@ -1,27 +1,39 @@
-AIR QUALITY DATA QUALITY AND EXTREME VALUE REPORT
+AIRWATCH - DATA QUALITY REPORT
 =======================================================
 Total records: 8745
-Minimum unchanged run threshold: 6 hours
+Pollutant columns checked: 9
+Unchanged run threshold: 6 consecutive hours
 
-UNCHANGED READING ANALYSIS
+TIMESTAMP CHECKS
 -----------------------------------
-Records with at least one unchanged pollutant: 8659
-Records with repeated complete pollutant profiles: 620
+Invalid timestamps: 0
+Duplicate timestamp records: 0
+Timestamp gap records: 0
 
-EXTREME VALUE ANALYSIS
+MISSING AND INVALID VALUES
+-----------------------------------
+Records with missing pollutant values: 0
+Records with non-numeric pollutant values: 0
+Records with negative pollutant values: 0
+
+UNCHANGED READING CHECKS
+-----------------------------------
+Records with unchanged pollutant runs: 8659
+Records with repeated complete profiles: 620
+
+STATISTICAL EXTREME CHECKS
 -----------------------------------
 Records with at least one 1.5x IQR extreme: 4176
 Records with at least one 3x IQR extreme: 3485
 
 OVERALL QUALITY REVIEW
 -----------------------------------
-Records requiring quality review: 620
-Review percentage: 7.09%
+Records requiring review: 8659
+Review percentage: 99.02%
 
-INTERPRETATION
+IMPORTANT NOTES
 -----------------------------------
-IQR flags identify statistically unusual readings.
-Unchanged readings identify possible data repetition.
-Extreme readings are not automatically sensor failures.
-Flags are investigation candidates, not confirmed events.
-Original pollutant readings have not been deleted.
+Original rows are retained; no records were automatically deleted.
+Unchanged readings are flagged only across consecutive hourly timestamps.
+Statistical extremes may represent genuine pollution events.
+All flags are investigation candidates, not confirmed sensor failures.
