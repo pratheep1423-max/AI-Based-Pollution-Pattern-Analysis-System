@@ -8,6 +8,7 @@ Stages:
     2. Anomaly detection
     3. Episode grouping
     4. Alert generation
+    5. Chronological forecast evaluation
 
 The script stops immediately if a stage fails or does not create its
 expected output. It uses the same Python interpreter that runs detect.py,
@@ -54,6 +55,13 @@ STAGES = [
         "outputs": [
             ROOT / "alerts.csv",
             ROOT / "reports" / "alert_generation_summary.txt",
+        ],
+    },
+    {
+        "name": "Chronological forecast evaluation",
+        "script": ROOT / "src" / "forecast_evaluation.py",
+        "outputs": [
+            ROOT / "reports" / "model_evaluation_summary.txt",
         ],
     },
 ]

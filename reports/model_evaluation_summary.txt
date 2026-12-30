@@ -1,0 +1,54 @@
+AIRWATCH CHRONOLOGICAL FORECAST EVALUATION
+================================================
+Split: chronological 80% training / final 20% holdout
+Evaluation: one-step-ahead rolling predictions
+Baseline: persistence (last observed value)
+Forecast horizon displayed by the app: 24 h, 48 h, or 7 d
+
+Target: PM2.5 (µg/m³)
+Training rows: 6861
+Holdout rows: 1716
+Random Forest MAE: 25.3320
+Persistence MAE: 7.8659
+Random Forest RMSE: 123.4005
+Persistence RMSE: 37.8685
+Random Forest R²: 0.1118
+Persistence R²: 0.9164
+Forecast selected by training calibration: Random Forest
+Persistence outperformed Random Forest on holdout RMSE.
+Random Forest was selected using RMSE on a chronological calibration slice within the training period (Random Forest 21.7377; persistence 27.1559). The final holdout was not used to choose the displayed future forecast.
+
+Target: PM10 (µg/m³)
+Training rows: 6861
+Holdout rows: 1716
+Random Forest MAE: 13.3767
+Persistence MAE: 8.9992
+Random Forest RMSE: 56.3587
+Persistence RMSE: 34.5824
+Random Forest R²: 0.3563
+Persistence R²: 0.7576
+Forecast selected by training calibration: Persistence baseline
+Persistence outperformed Random Forest on holdout RMSE.
+Persistence baseline was selected using RMSE on a chronological calibration slice within the training period (Random Forest 19.6136; persistence 15.9813). The final holdout was not used to choose the displayed future forecast.
+
+Target: AQI
+Training rows: 6861
+Holdout rows: 1716
+Random Forest MAE: 13.4441
+Persistence MAE: 2.0070
+Random Forest RMSE: 41.6930
+Persistence RMSE: 5.7128
+Random Forest R²: 0.7453
+Persistence R²: 0.9952
+Forecast selected by training calibration: Persistence baseline
+Persistence outperformed Random Forest on holdout RMSE.
+Persistence baseline was selected using RMSE on a chronological calibration slice within the training period (Random Forest 3.7774; persistence 3.4645). The final holdout was not used to choose the displayed future forecast.
+
+INTERPRETATION AND LIMITATIONS
+- Metrics describe this dataset's held-out period only.
+- The model is not claimed to outperform persistence unless the reported metrics show it.
+- Holdout predictions use prior observed readings at each hour.
+- Future forecasts are recursive and can accumulate error.
+- AQI is forecast as supplied; its source calculation is unverified.
+- The empirical forecast band is not a guaranteed prediction interval.
+- No labeled anomaly or confirmed sensor-fault outcomes are available.
