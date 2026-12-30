@@ -1,0 +1,32 @@
+AIRWATCH ALERT GENERATION REPORT
+=============================================
+Total potential episodes: 150
+
+ALERT CATEGORIES
+-----------------------------------
+Unusual Pollutant Pattern: 76
+Extreme Pollution Candidate: 74
+
+ALERT PRIORITIES
+-----------------------------------
+High: 16
+Medium: 28
+Low: 106
+
+REVIEW STATUS
+-----------------------------------
+Pending Review: 150
+
+CLASSIFICATION THRESHOLDS
+-----------------------------------
+PM2.5 project threshold: 60 µg/m³
+PM10 project threshold: 100 µg/m³
+
+INTERPRETATION
+-----------------------------------
+Alerts represent potential unusual episodes.
+They are not confirmed pollution events.
+They do not establish sensor failure.
+High priority represents internal investigation priority.
+Thresholds are provisional project values, not official
+public-health warning limits.

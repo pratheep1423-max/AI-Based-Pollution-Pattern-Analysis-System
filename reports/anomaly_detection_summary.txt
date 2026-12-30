@@ -1,0 +1,23 @@
+ISOLATION FOREST ANOMALY DETECTION REPORT
+==================================================
+Total records: 8745
+Number of pollutant features: 8
+Contamination setting: 0.05
+
+DETECTION RESULTS
+-----------------------------------
+Potential anomalies: 438
+Normal observations: 8307
+Potential anomaly percentage: 5.01%
+
+MODEL CONFIGURATION
+-----------------------------------
+Algorithm: Isolation Forest
+Number of trees: 200
+Random state: 42
+
+INTERPRETATION
+-----------------------------------
+Potential anomalies are statistically unusual pollutant combinations.
+They are not confirmed pollution events or sensor failures.
+Contamination is a model setting, not a measured real-world rate.

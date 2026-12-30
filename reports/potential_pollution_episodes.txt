@@ -1,0 +1,1362 @@
+POTENTIAL POLLUTION EPISODE REPORT
+==================================================
+Total anomalous records: 438
+Total potential episodes: 150
+
+EPISODE DETAILS
+--------------------------------------------------
+Episode ID: 1
+Start: 2025-01-03 19:00:00
+End: 2025-01-03 19:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.00080
+
+Episode ID: 2
+Start: 2025-01-04 20:00:00
+End: 2025-01-05 01:00:00
+Duration: 6 hours
+Anomalous hours: 6
+Maximum PM2.5: 102.36
+Maximum PM10: 129.17
+Average anomaly score: -0.07482
+
+Episode ID: 3
+Start: 2025-01-05 20:00:00
+End: 2025-01-05 23:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 93.54
+Maximum PM10: 118.23
+Average anomaly score: -0.02297
+
+Episode ID: 4
+Start: 2025-01-06 19:00:00
+End: 2025-01-07 04:00:00
+Duration: 10 hours
+Anomalous hours: 10
+Maximum PM2.5: 92.85
+Maximum PM10: 117.39
+Average anomaly score: -0.04626
+
+Episode ID: 5
+Start: 2025-01-07 06:00:00
+End: 2025-01-07 09:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 110.83
+Maximum PM10: 139.67
+Average anomaly score: -0.07092
+
+Episode ID: 6
+Start: 2025-01-07 18:00:00
+End: 2025-01-07 18:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.13367
+
+Episode ID: 7
+Start: 2025-01-21 21:00:00
+End: 2025-01-22 00:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 105.82
+Maximum PM10: 133.45
+Average anomaly score: -0.05497
+
+Episode ID: 8
+Start: 2025-01-31 21:00:00
+End: 2025-01-31 21:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 67.36
+Maximum PM10: 85.84
+Average anomaly score: -0.02287
+
+Episode ID: 9
+Start: 2025-02-01 22:00:00
+End: 2025-02-01 22:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 82.58
+Maximum PM10: 104.58
+Average anomaly score: -0.00922
+
+Episode ID: 10
+Start: 2025-02-04 00:00:00
+End: 2025-02-04 00:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 88.12
+Maximum PM10: 111.5
+Average anomaly score: -0.06132
+
+Episode ID: 11
+Start: 2025-02-04 20:00:00
+End: 2025-02-04 22:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 76.45
+Maximum PM10: 97.1
+Average anomaly score: -0.02751
+
+Episode ID: 12
+Start: 2025-02-05 00:00:00
+End: 2025-02-05 01:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 63.17
+Maximum PM10: 80.59
+Average anomaly score: -0.05322
+
+Episode ID: 13
+Start: 2025-02-05 05:00:00
+End: 2025-02-05 08:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 84.3
+Maximum PM10: 106.77
+Average anomaly score: -0.05512
+
+Episode ID: 14
+Start: 2025-02-05 10:00:00
+End: 2025-02-05 10:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 84.91
+Maximum PM10: 107.52
+Average anomaly score: -0.01853
+
+Episode ID: 15
+Start: 2025-02-05 21:00:00
+End: 2025-02-05 21:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 111.83
+Maximum PM10: 140.91
+Average anomaly score: -0.01273
+
+Episode ID: 16
+Start: 2025-02-06 23:00:00
+End: 2025-02-07 00:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 75.4
+Maximum PM10: 95.74
+Average anomaly score: -0.03615
+
+Episode ID: 17
+Start: 2025-02-08 08:00:00
+End: 2025-02-08 08:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 89.48
+Maximum PM10: 113.2
+Average anomaly score: -0.05204
+
+Episode ID: 18
+Start: 2025-02-08 23:00:00
+End: 2025-02-08 23:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 89.97
+Maximum PM10: 113.8
+Average anomaly score: -0.01397
+
+Episode ID: 19
+Start: 2025-02-09 06:00:00
+End: 2025-02-09 07:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 82.88
+Maximum PM10: 105.01
+Average anomaly score: -0.00897
+
+Episode ID: 20
+Start: 2025-02-10 22:00:00
+End: 2025-02-11 00:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 115.73
+Maximum PM10: 145.75
+Average anomaly score: -0.08040
+
+Episode ID: 21
+Start: 2025-02-11 22:00:00
+End: 2025-02-12 01:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 86.72
+Maximum PM10: 109.78
+Average anomaly score: -0.03873
+
+Episode ID: 22
+Start: 2025-02-12 21:00:00
+End: 2025-02-13 00:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 92.93
+Maximum PM10: 117.49
+Average anomaly score: -0.09113
+
+Episode ID: 23
+Start: 2025-02-13 20:00:00
+End: 2025-02-13 20:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 40.66
+Maximum PM10: 45.5
+Average anomaly score: -0.00467
+
+Episode ID: 24
+Start: 2025-02-13 22:00:00
+End: 2025-02-14 01:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 75.91
+Maximum PM10: 45.5
+Average anomaly score: -0.05952
+
+Episode ID: 25
+Start: 2025-02-14 07:00:00
+End: 2025-02-14 08:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 78.42
+Maximum PM10: 45.5
+Average anomaly score: -0.01558
+
+Episode ID: 26
+Start: 2025-02-14 17:00:00
+End: 2025-02-14 17:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.02063
+
+Episode ID: 27
+Start: 2025-02-14 19:00:00
+End: 2025-02-14 19:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 28.0
+Maximum PM10: 45.5
+Average anomaly score: -0.03433
+
+Episode ID: 28
+Start: 2025-02-15 08:00:00
+End: 2025-02-15 08:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.04563
+
+Episode ID: 29
+Start: 2025-02-17 10:00:00
+End: 2025-02-17 11:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.05030
+
+Episode ID: 30
+Start: 2025-02-18 17:00:00
+End: 2025-02-18 17:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 48.0
+Maximum PM10: 61.76
+Average anomaly score: -0.05972
+
+Episode ID: 31
+Start: 2025-02-18 21:00:00
+End: 2025-02-18 21:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 90.42
+Maximum PM10: 114.36
+Average anomaly score: -0.00487
+
+Episode ID: 32
+Start: 2025-02-18 23:00:00
+End: 2025-02-18 23:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.00943
+
+Episode ID: 33
+Start: 2025-02-19 03:00:00
+End: 2025-02-19 03:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 72.18
+Maximum PM10: 91.75
+Average anomaly score: -0.05532
+
+Episode ID: 34
+Start: 2025-02-19 07:00:00
+End: 2025-02-19 07:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 73.86
+Maximum PM10: 93.81
+Average anomaly score: -0.01671
+
+Episode ID: 35
+Start: 2025-02-19 21:00:00
+End: 2025-02-19 21:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 64.79
+Maximum PM10: 134.52
+Average anomaly score: -0.01905
+
+Episode ID: 36
+Start: 2025-02-25 12:00:00
+End: 2025-02-25 13:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.02821
+
+Episode ID: 37
+Start: 2025-02-26 07:00:00
+End: 2025-02-26 07:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 66.08
+Maximum PM10: 84.18
+Average anomaly score: -0.00051
+
+Episode ID: 38
+Start: 2025-03-15 02:00:00
+End: 2025-03-15 02:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 517.77
+Maximum PM10: 644.27
+Average anomaly score: -0.08678
+
+Episode ID: 39
+Start: 2025-03-24 16:00:00
+End: 2025-03-24 16:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 32.0
+Maximum PM10: 41.92
+Average anomaly score: -0.19339
+
+Episode ID: 40
+Start: 2025-04-07 20:00:00
+End: 2025-04-07 20:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 54.78
+Maximum PM10: 70.11
+Average anomaly score: -0.01815
+
+Episode ID: 41
+Start: 2025-05-23 16:00:00
+End: 2025-05-23 17:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 9.0
+Maximum PM10: 13.4
+Average anomaly score: -0.02524
+
+Episode ID: 42
+Start: 2025-06-26 12:00:00
+End: 2025-06-26 13:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 33.97
+Maximum PM10: 10.92
+Average anomaly score: -0.06195
+
+Episode ID: 43
+Start: 2025-06-26 16:00:00
+End: 2025-06-26 17:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 8.56
+Maximum PM10: 12.85
+Average anomaly score: -0.00650
+
+Episode ID: 44
+Start: 2025-08-15 14:00:00
+End: 2025-08-15 14:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 28.05
+Maximum PM10: 37.02
+Average anomaly score: -0.04450
+
+Episode ID: 45
+Start: 2025-09-09 09:00:00
+End: 2025-09-11 18:00:00
+Duration: 58 hours
+Anomalous hours: 58
+Maximum PM2.5: 107.6
+Maximum PM10: 135.67
+Average anomaly score: -0.09270
+
+Episode ID: 46
+Start: 2025-09-11 20:00:00
+End: 2025-09-12 05:00:00
+Duration: 10 hours
+Anomalous hours: 10
+Maximum PM2.5: 30.85
+Maximum PM10: 40.5
+Average anomaly score: -0.02022
+
+Episode ID: 47
+Start: 2025-09-12 08:00:00
+End: 2025-09-12 09:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 27.02
+Maximum PM10: 35.74
+Average anomaly score: -0.02576
+
+Episode ID: 48
+Start: 2025-09-12 13:00:00
+End: 2025-09-12 13:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 20.98
+Maximum PM10: 28.26
+Average anomaly score: -0.02333
+
+Episode ID: 49
+Start: 2025-09-12 18:00:00
+End: 2025-09-12 19:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 23.02
+Maximum PM10: 30.79
+Average anomaly score: -0.03055
+
+Episode ID: 50
+Start: 2025-09-12 21:00:00
+End: 2025-09-12 21:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 9.3
+Maximum PM10: 13.77
+Average anomaly score: -0.01885
+
+Episode ID: 51
+Start: 2025-09-12 23:00:00
+End: 2025-09-12 23:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 17.12
+Maximum PM10: 23.46
+Average anomaly score: -0.01157
+
+Episode ID: 52
+Start: 2025-09-13 07:00:00
+End: 2025-09-13 07:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 25.35
+Maximum PM10: 33.6
+Average anomaly score: -0.01290
+
+Episode ID: 53
+Start: 2025-09-13 13:00:00
+End: 2025-09-13 13:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 37.03
+Maximum PM10: 48.16
+Average anomaly score: -0.01315
+
+Episode ID: 54
+Start: 2025-09-15 10:00:00
+End: 2025-09-15 13:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 24.9
+Maximum PM10: 33.12
+Average anomaly score: -0.01778
+
+Episode ID: 55
+Start: 2025-09-15 15:00:00
+End: 2025-09-15 16:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 16.08
+Maximum PM10: 22.16
+Average anomaly score: -0.01206
+
+Episode ID: 56
+Start: 2025-09-15 18:00:00
+End: 2025-09-15 18:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 17.15
+Maximum PM10: 23.5
+Average anomaly score: -0.00781
+
+Episode ID: 57
+Start: 2025-09-15 20:00:00
+End: 2025-09-15 20:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 12.12
+Maximum PM10: 17.26
+Average anomaly score: -0.02698
+
+Episode ID: 58
+Start: 2025-09-16 00:00:00
+End: 2025-09-16 00:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 47.62
+Maximum PM10: 61.29
+Average anomaly score: -0.00884
+
+Episode ID: 59
+Start: 2025-09-16 05:00:00
+End: 2025-09-16 05:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 44.8
+Maximum PM10: 57.75
+Average anomaly score: -0.00565
+
+Episode ID: 60
+Start: 2025-09-16 08:00:00
+End: 2025-09-16 10:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 56.08
+Maximum PM10: 71.8
+Average anomaly score: -0.03358
+
+Episode ID: 61
+Start: 2025-09-16 17:00:00
+End: 2025-09-16 18:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 30.02
+Maximum PM10: 39.46
+Average anomaly score: -0.03276
+
+Episode ID: 62
+Start: 2025-09-17 02:00:00
+End: 2025-09-17 02:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 22.92
+Maximum PM10: 30.66
+Average anomaly score: -0.02246
+
+Episode ID: 63
+Start: 2025-09-17 05:00:00
+End: 2025-09-17 05:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 19.85
+Maximum PM10: 26.81
+Average anomaly score: -0.00841
+
+Episode ID: 64
+Start: 2025-09-17 13:00:00
+End: 2025-09-17 14:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 36.83
+Maximum PM10: 47.91
+Average anomaly score: -0.01587
+
+Episode ID: 65
+Start: 2025-09-17 16:00:00
+End: 2025-09-17 17:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 31.93
+Maximum PM10: 41.84
+Average anomaly score: -0.03105
+
+Episode ID: 66
+Start: 2025-09-17 21:00:00
+End: 2025-09-17 21:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 63.85
+Maximum PM10: 81.41
+Average anomaly score: -0.00862
+
+Episode ID: 67
+Start: 2025-09-17 23:00:00
+End: 2025-09-17 23:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 41.07
+Maximum PM10: 53.16
+Average anomaly score: -0.01333
+
+Episode ID: 68
+Start: 2025-09-18 04:00:00
+End: 2025-09-18 05:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 49.9
+Maximum PM10: 64.1
+Average anomaly score: -0.01339
+
+Episode ID: 69
+Start: 2025-09-18 10:00:00
+End: 2025-09-18 10:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 23.95
+Maximum PM10: 31.95
+Average anomaly score: -0.00030
+
+Episode ID: 70
+Start: 2025-09-19 03:00:00
+End: 2025-09-19 03:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 22.05
+Maximum PM10: 29.57
+Average anomaly score: -0.00752
+
+Episode ID: 71
+Start: 2025-09-19 09:00:00
+End: 2025-09-19 09:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 32.06
+Maximum PM10: 41.98
+Average anomaly score: -0.00016
+
+Episode ID: 72
+Start: 2025-09-19 19:00:00
+End: 2025-09-19 20:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 37.77
+Maximum PM10: 49.07
+Average anomaly score: -0.01509
+
+Episode ID: 73
+Start: 2025-09-20 15:00:00
+End: 2025-09-20 17:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 28.93
+Maximum PM10: 38.12
+Average anomaly score: -0.01965
+
+Episode ID: 74
+Start: 2025-09-21 03:00:00
+End: 2025-09-21 03:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 44.8
+Maximum PM10: 57.79
+Average anomaly score: -0.01668
+
+Episode ID: 75
+Start: 2025-09-24 01:00:00
+End: 2025-09-24 04:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 6.98
+Maximum PM10: 10.89
+Average anomaly score: -0.01943
+
+Episode ID: 76
+Start: 2025-09-24 06:00:00
+End: 2025-09-24 06:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 7.09
+Maximum PM10: 11.03
+Average anomaly score: -0.02129
+
+Episode ID: 77
+Start: 2025-09-26 00:00:00
+End: 2025-09-26 02:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 8.98
+Maximum PM10: 11.91
+Average anomaly score: -0.00572
+
+Episode ID: 78
+Start: 2025-09-26 04:00:00
+End: 2025-09-26 04:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 7.02
+Maximum PM10: 12.18
+Average anomaly score: -0.01143
+
+Episode ID: 79
+Start: 2025-09-26 13:00:00
+End: 2025-09-26 13:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 37.18
+Maximum PM10: 48.34
+Average anomaly score: -0.01626
+
+Episode ID: 80
+Start: 2025-09-27 00:00:00
+End: 2025-09-27 00:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 86.24
+Maximum PM10: 109.18
+Average anomaly score: -0.00685
+
+Episode ID: 81
+Start: 2025-09-27 20:00:00
+End: 2025-09-28 00:00:00
+Duration: 5 hours
+Anomalous hours: 5
+Maximum PM2.5: 86.81
+Maximum PM10: 109.89
+Average anomaly score: -0.01405
+
+Episode ID: 82
+Start: 2025-09-28 03:00:00
+End: 2025-09-28 05:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 77.78
+Maximum PM10: 98.68
+Average anomaly score: -0.00688
+
+Episode ID: 83
+Start: 2025-09-28 07:00:00
+End: 2025-09-28 09:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 97.75
+Maximum PM10: 123.48
+Average anomaly score: -0.03132
+
+Episode ID: 84
+Start: 2025-09-28 11:00:00
+End: 2025-09-28 11:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 55.02
+Maximum PM10: 70.47
+Average anomaly score: -0.01633
+
+Episode ID: 85
+Start: 2025-09-28 21:00:00
+End: 2025-09-28 23:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 67.68
+Maximum PM10: 86.2
+Average anomaly score: -0.00785
+
+Episode ID: 86
+Start: 2025-09-29 01:00:00
+End: 2025-09-29 01:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 9.9
+Maximum PM10: 14.52
+Average anomaly score: -0.00480
+
+Episode ID: 87
+Start: 2025-09-29 03:00:00
+End: 2025-09-29 03:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 8.07
+Maximum PM10: 12.25
+Average anomaly score: -0.01416
+
+Episode ID: 88
+Start: 2025-09-30 00:00:00
+End: 2025-09-30 05:00:00
+Duration: 6 hours
+Anomalous hours: 6
+Maximum PM2.5: 119.0
+Maximum PM10: 149.8
+Average anomaly score: -0.03573
+
+Episode ID: 89
+Start: 2025-09-30 07:00:00
+End: 2025-09-30 12:00:00
+Duration: 6 hours
+Anomalous hours: 6
+Maximum PM2.5: 89.0
+Maximum PM10: 112.6
+Average anomaly score: -0.01649
+
+Episode ID: 90
+Start: 2025-09-30 15:00:00
+End: 2025-09-30 17:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 46.97
+Maximum PM10: 60.48
+Average anomaly score: -0.02401
+
+Episode ID: 91
+Start: 2025-09-30 21:00:00
+End: 2025-09-30 22:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 73.99
+Maximum PM10: 93.99
+Average anomaly score: -0.00349
+
+Episode ID: 92
+Start: 2025-10-01 00:00:00
+End: 2025-10-01 11:00:00
+Duration: 12 hours
+Anomalous hours: 12
+Maximum PM2.5: 111.78
+Maximum PM10: 140.84
+Average anomaly score: -0.02532
+
+Episode ID: 93
+Start: 2025-10-01 20:00:00
+End: 2025-10-01 23:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 101.72
+Maximum PM10: 128.38
+Average anomaly score: -0.02532
+
+Episode ID: 94
+Start: 2025-10-02 03:00:00
+End: 2025-10-02 03:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 78.7
+Maximum PM10: 99.87
+Average anomaly score: -0.02366
+
+Episode ID: 95
+Start: 2025-10-02 05:00:00
+End: 2025-10-02 09:00:00
+Duration: 5 hours
+Anomalous hours: 5
+Maximum PM2.5: 97.72
+Maximum PM10: 123.46
+Average anomaly score: -0.03311
+
+Episode ID: 96
+Start: 2025-10-02 17:00:00
+End: 2025-10-02 17:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 13.08
+Maximum PM10: 18.45
+Average anomaly score: -0.01898
+
+Episode ID: 97
+Start: 2025-10-03 06:00:00
+End: 2025-10-03 06:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 62.92
+Maximum PM10: 80.27
+Average anomaly score: -0.00960
+
+Episode ID: 98
+Start: 2025-10-03 09:00:00
+End: 2025-10-03 09:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 75.85
+Maximum PM10: 96.27
+Average anomaly score: -0.01169
+
+Episode ID: 99
+Start: 2025-10-03 12:00:00
+End: 2025-10-03 12:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 56.95
+Maximum PM10: 72.86
+Average anomaly score: -0.04841
+
+Episode ID: 100
+Start: 2025-10-03 15:00:00
+End: 2025-10-03 15:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 42.35
+Maximum PM10: 54.76
+Average anomaly score: -0.01479
+
+Episode ID: 101
+Start: 2025-10-03 17:00:00
+End: 2025-10-03 17:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 52.92
+Maximum PM10: 67.86
+Average anomaly score: -0.01827
+
+Episode ID: 102
+Start: 2025-10-04 17:00:00
+End: 2025-10-04 17:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 14.0
+Maximum PM10: 19.6
+Average anomaly score: -0.00278
+
+Episode ID: 103
+Start: 2025-10-06 07:00:00
+End: 2025-10-06 07:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 17.05
+Maximum PM10: 23.39
+Average anomaly score: -0.00330
+
+Episode ID: 104
+Start: 2025-10-06 09:00:00
+End: 2025-10-06 09:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 25.97
+Maximum PM10: 34.44
+Average anomaly score: -0.02618
+
+Episode ID: 105
+Start: 2025-10-06 16:00:00
+End: 2025-10-06 17:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 38.97
+Maximum PM10: 50.57
+Average anomaly score: -0.02245
+
+Episode ID: 106
+Start: 2025-10-06 22:00:00
+End: 2025-10-06 23:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 18.8
+Maximum PM10: 25.52
+Average anomaly score: -0.00385
+
+Episode ID: 107
+Start: 2025-10-07 15:00:00
+End: 2025-10-07 16:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.01285
+
+Episode ID: 108
+Start: 2025-10-07 18:00:00
+End: 2025-10-07 20:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.00616
+
+Episode ID: 109
+Start: 2025-10-08 08:00:00
+End: 2025-10-08 10:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.01879
+
+Episode ID: 110
+Start: 2025-10-09 10:00:00
+End: 2025-10-09 10:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 41.87
+Maximum PM10: 54.15
+Average anomaly score: -0.01873
+
+Episode ID: 111
+Start: 2025-10-09 19:00:00
+End: 2025-10-09 19:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 53.84
+Maximum PM10: 68.98
+Average anomaly score: -0.01358
+
+Episode ID: 112
+Start: 2025-10-09 22:00:00
+End: 2025-10-09 23:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 78.87
+Maximum PM10: 100.04
+Average anomaly score: -0.01402
+
+Episode ID: 113
+Start: 2025-10-10 15:00:00
+End: 2025-10-10 16:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 33.0
+Maximum PM10: 43.16
+Average anomaly score: -0.03076
+
+Episode ID: 114
+Start: 2025-10-10 18:00:00
+End: 2025-10-10 19:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 19.93
+Maximum PM10: 37.69
+Average anomaly score: -0.02921
+
+Episode ID: 115
+Start: 2025-10-10 22:00:00
+End: 2025-10-10 23:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 9.08
+Maximum PM10: 13.76
+Average anomaly score: -0.02090
+
+Episode ID: 116
+Start: 2025-10-11 12:00:00
+End: 2025-10-11 14:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 19.0
+Maximum PM10: 25.8
+Average anomaly score: -0.02427
+
+Episode ID: 117
+Start: 2025-10-11 17:00:00
+End: 2025-10-11 17:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 21.05
+Maximum PM10: 28.34
+Average anomaly score: -0.00780
+
+Episode ID: 118
+Start: 2025-10-11 20:00:00
+End: 2025-10-11 22:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 71.51
+Maximum PM10: 90.91
+Average anomaly score: -0.01593
+
+Episode ID: 119
+Start: 2025-10-12 00:00:00
+End: 2025-10-12 13:00:00
+Duration: 14 hours
+Anomalous hours: 14
+Maximum PM2.5: 104.65
+Maximum PM10: 132.0
+Average anomaly score: -0.04688
+
+Episode ID: 120
+Start: 2025-10-12 18:00:00
+End: 2025-10-13 00:00:00
+Duration: 7 hours
+Anomalous hours: 7
+Maximum PM2.5: 118.75
+Maximum PM10: 149.49
+Average anomaly score: -0.03735
+
+Episode ID: 121
+Start: 2025-10-13 06:00:00
+End: 2025-10-13 06:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 71.42
+Maximum PM10: 90.81
+Average anomaly score: -0.01228
+
+Episode ID: 122
+Start: 2025-10-13 08:00:00
+End: 2025-10-13 13:00:00
+Duration: 6 hours
+Anomalous hours: 6
+Maximum PM2.5: 73.86
+Maximum PM10: 93.83
+Average anomaly score: -0.02278
+
+Episode ID: 123
+Start: 2025-10-14 10:00:00
+End: 2025-10-14 10:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.02256
+
+Episode ID: 124
+Start: 2025-10-14 19:00:00
+End: 2025-10-15 00:00:00
+Duration: 6 hours
+Anomalous hours: 6
+Maximum PM2.5: 126.95
+Maximum PM10: 159.65
+Average anomaly score: -0.06447
+
+Episode ID: 125
+Start: 2025-10-15 06:00:00
+End: 2025-10-15 11:00:00
+Duration: 6 hours
+Anomalous hours: 6
+Maximum PM2.5: 82.89
+Maximum PM10: 105.0
+Average anomaly score: -0.03488
+
+Episode ID: 126
+Start: 2025-10-15 13:00:00
+End: 2025-10-15 15:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 63.96
+Maximum PM10: 81.54
+Average anomaly score: -0.02082
+
+Episode ID: 127
+Start: 2025-10-15 17:00:00
+End: 2025-10-15 17:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 66.88
+Maximum PM10: 85.16
+Average anomaly score: -0.01181
+
+Episode ID: 128
+Start: 2025-10-15 19:00:00
+End: 2025-10-15 20:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 97.45
+Maximum PM10: 123.08
+Average anomaly score: -0.03152
+
+Episode ID: 129
+Start: 2025-10-16 00:00:00
+End: 2025-10-16 11:00:00
+Duration: 12 hours
+Anomalous hours: 12
+Maximum PM2.5: 91.9
+Maximum PM10: 116.2
+Average anomaly score: -0.03123
+
+Episode ID: 130
+Start: 2025-10-16 14:00:00
+End: 2025-10-16 14:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 31.3
+Maximum PM10: 41.01
+Average anomaly score: -0.03945
+
+Episode ID: 131
+Start: 2025-10-19 20:00:00
+End: 2025-10-19 21:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 137.98
+Maximum PM10: 310.07
+Average anomaly score: -0.01302
+
+Episode ID: 132
+Start: 2025-10-20 19:00:00
+End: 2025-10-20 19:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 106.62
+Maximum PM10: 242.12
+Average anomaly score: -0.00108
+
+Episode ID: 133
+Start: 2025-11-28 22:00:00
+End: 2025-11-28 22:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 33.97
+Maximum PM10: 45.5
+Average anomaly score: -0.00490
+
+Episode ID: 134
+Start: 2025-11-29 14:00:00
+End: 2025-11-29 15:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 445.07
+Maximum PM10: 538.91
+Average anomaly score: -0.06338
+
+Episode ID: 135
+Start: 2025-11-30 00:00:00
+End: 2025-11-30 14:00:00
+Duration: 15 hours
+Anomalous hours: 15
+Maximum PM2.5: 985.0
+Maximum PM10: 45.5
+Average anomaly score: -0.02406
+
+Episode ID: 136
+Start: 2025-11-30 16:00:00
+End: 2025-12-01 09:00:00
+Duration: 18 hours
+Anomalous hours: 18
+Maximum PM2.5: 985.0
+Maximum PM10: 45.5
+Average anomaly score: -0.01626
+
+Episode ID: 137
+Start: 2025-12-01 23:00:00
+End: 2025-12-02 09:00:00
+Duration: 11 hours
+Anomalous hours: 11
+Maximum PM2.5: 50.53
+Maximum PM10: 902.3
+Average anomaly score: -0.02817
+
+Episode ID: 138
+Start: 2025-12-02 20:00:00
+End: 2025-12-02 21:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 35.97
+Maximum PM10: 290.22
+Average anomaly score: -0.01897
+
+Episode ID: 139
+Start: 2025-12-05 16:00:00
+End: 2025-12-05 16:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 56.14
+Maximum PM10: 71.85
+Average anomaly score: -0.00674
+
+Episode ID: 140
+Start: 2025-12-11 07:00:00
+End: 2025-12-11 08:00:00
+Duration: 2 hours
+Anomalous hours: 2
+Maximum PM2.5: 127.53
+Maximum PM10: 160.37
+Average anomaly score: -0.01585
+
+Episode ID: 141
+Start: 2025-12-11 20:00:00
+End: 2025-12-11 23:00:00
+Duration: 4 hours
+Anomalous hours: 4
+Maximum PM2.5: 167.91
+Maximum PM10: 210.6
+Average anomaly score: -0.00660
+
+Episode ID: 142
+Start: 2025-12-12 01:00:00
+End: 2025-12-12 01:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 142.88
+Maximum PM10: 179.34
+Average anomaly score: -0.01342
+
+Episode ID: 143
+Start: 2025-12-12 21:00:00
+End: 2025-12-12 23:00:00
+Duration: 3 hours
+Anomalous hours: 3
+Maximum PM2.5: 161.96
+Maximum PM10: 203.08
+Average anomaly score: -0.00630
+
+Episode ID: 144
+Start: 2025-12-14 09:00:00
+End: 2025-12-14 09:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 93.18
+Maximum PM10: 117.74
+Average anomaly score: -0.07419
+
+Episode ID: 145
+Start: 2025-12-21 23:00:00
+End: 2025-12-21 23:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 136.96
+Maximum PM10: 172.08
+Average anomaly score: -0.00467
+
+Episode ID: 146
+Start: 2025-12-22 09:00:00
+End: 2025-12-22 09:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 124.54
+Maximum PM10: 156.62
+Average anomaly score: -0.01900
+
+Episode ID: 147
+Start: 2025-12-30 04:00:00
+End: 2025-12-30 04:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 106.88
+Maximum PM10: 134.79
+Average anomaly score: -0.01154
+
+Episode ID: 148
+Start: 2025-12-30 08:00:00
+End: 2025-12-30 08:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 118.16
+Maximum PM10: 148.75
+Average anomaly score: -0.00677
+
+Episode ID: 149
+Start: 2025-12-31 07:00:00
+End: 2025-12-31 07:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 125.48
+Maximum PM10: 157.88
+Average anomaly score: -0.02853
+
+Episode ID: 150
+Start: 2025-12-31 09:00:00
+End: 2025-12-31 09:00:00
+Duration: 1 hours
+Anomalous hours: 1
+Maximum PM2.5: 128.7
+Maximum PM10: 161.83
+Average anomaly score: -0.00195
+
+INTERPRETATION
+--------------------------------------------------
+Episodes represent consecutive statistically unusual readings.
+They are not confirmed pollution events or sensor failures.
+Further investigation using quality checks and domain knowledge is required.

@@ -1,0 +1,27 @@
+AIR QUALITY DATA QUALITY AND EXTREME VALUE REPORT
+=======================================================
+Total records: 8745
+Minimum unchanged run threshold: 6 hours
+
+UNCHANGED READING ANALYSIS
+-----------------------------------
+Records with at least one unchanged pollutant: 8659
+Records with repeated complete pollutant profiles: 620
+
+EXTREME VALUE ANALYSIS
+-----------------------------------
+Records with at least one 1.5x IQR extreme: 4176
+Records with at least one 3x IQR extreme: 3485
+
+OVERALL QUALITY REVIEW
+-----------------------------------
+Records requiring quality review: 620
+Review percentage: 7.09%
+
+INTERPRETATION
+-----------------------------------
+IQR flags identify statistically unusual readings.
+Unchanged readings identify possible data repetition.
+Extreme readings are not automatically sensor failures.
+Flags are investigation candidates, not confirmed events.
+Original pollutant readings have not been deleted.
